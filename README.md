@@ -1,9 +1,11 @@
-# Python Image Captcha Solver (Text Captcha OCR) with CapMonster Cloud
+# Image Captcha Solver for Python (Text Captcha OCR, CapMonster Cloud)
 
 [![tests](https://github.com/CapMonsterCloud/python-image-captcha-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/python-image-captcha-solver/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Task: ImageToText](https://img.shields.io/badge/Task-ImageToText-blue)](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-image-captcha&utm_content=badge)
 
-A small **Python image captcha solver**: send a picture with distorted text and get the characters back, using the ImageToText task of the official [CapMonster Cloud](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-image-captcha&utm_content=intro) Python SDK. Works with files, image URLs and `data:` URIs, and includes a built-in demo image so the first run needs nothing but an API key.
+A small **Python image captcha solver**: send a picture with distorted text and get the characters back, using the ImageToText task of the official [CapMonster Cloud text captcha solver](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-image-captcha&utm_content=intro) Python SDK. Works with files, image URLs and `data:` URIs, and includes a built-in demo image so the first run needs nothing but an API key.
 
 ## What this example does
 
@@ -56,7 +58,7 @@ pytest -q
 
 ## Get an API key
 
-This example needs a CapMonster Cloud account and API key. Register and get the key on the [image captcha recognition page](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-image-captcha&utm_content=cta). There you will also find pricing and the API description.
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [image captcha recognition page](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-image-captcha&utm_content=cta). There you will also find pricing and the API description. New users can ask support for a $0.10 test balance after registering.
 
 ## Responsible use
 
