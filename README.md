@@ -46,6 +46,12 @@ pytest -q
 - **Hints improve accuracy.** `--numeric` restricts the answer to digits, `--case` keeps letter case, `--math` asks the service to calculate an expression such as `7 + 3`. `--module` selects a specialized recognition module when one exists for the site.
 - **Raw bytes in, base64 out.** The SDK takes `image_bytes` and encodes them itself, so there is no manual base64 handling in your code.
 
+## ImageToText basics
+
+- The task takes a picture of the captcha and returns the recognized characters as text.
+- Send only the captcha image itself, cropped from the page if needed.
+- Each captcha is solved separately: when the site shows a new image, send a new request.
+
 ## Common errors
 
 | Symptom | Cause and fix |
